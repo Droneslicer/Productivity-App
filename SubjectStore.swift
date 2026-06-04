@@ -122,3 +122,4 @@ class SubjectStore: ObservableObject {
         return subjects.reduce(0) { $0 + $1.currentDPMark } / Double(subjects.count)
     }
 }
+
